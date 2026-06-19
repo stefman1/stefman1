@@ -1,16 +1,28 @@
-## Hi there 👋
+# Stefan Kamenev
 
-<!--
-**stefman1/stefman1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build modern, mobile-first websites for local businesses with a focus on clean design, trust, and conversions.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Web design
+- UX/UI
+- Local business websites
+- Marketing and sales
+- AI-assisted development
+
+## Current Work
+
+- Building practice websites
+- Learning modern front-end tools
+- Creating reusable website systems for small businesses
+- Developing a clean workflow with Claude, GitHub, VS Code, and design tools
+
+## Tools I Am Learning
+
+- Claude / Claude Code
+- GitHub
+- VS Code
+- Astro
+- React / Next.js
+- Tailwind CSS
+- Figma / Canva
